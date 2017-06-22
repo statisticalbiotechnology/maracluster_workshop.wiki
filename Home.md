@@ -1,3 +1,4 @@
+# Less is More: How to combine open modification searches with clustering using MaRaCluster and MODa
 ## Prerequisites
 * [Java runtime environment (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 * [MaRaCluster](https://github.com/statisticalbiotechnology/maracluster/releases)
