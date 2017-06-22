@@ -8,7 +8,7 @@
 
 ## Getting started
 
-MaRaCluster [(The et al., 2016)](http://pubs.acs.org/doi/full/10.1021/acs.jproteome.5b00749) is an algorithm that identifies recurring spectra across several runs. In this workshop, we will use this tool to find spectra that are consistently not identified by regular search engines and could for example point us to post translational modifications or even unannotated peptides and proteins.
+MaRaCluster [(The&Käll, 2016)](http://pubs.acs.org/doi/full/10.1021/acs.jproteome.5b00749) is an algorithm that identifies recurring spectra across several runs. In this workshop, we will use this tool to find spectra that are consistently not identified by regular search engines and could for example point us to post translational modifications or even unannotated peptides and proteins.
 
 We will be analyzing data from a study on bladder cancer [(Latosinska et al., 2015)](http://europepmc.org/abstract/MED/26331617), for which RAW data is publicly available through the [PRIDE repository](https://www.ebi.ac.uk/pride/archive/projects/PXD002170). To save you some time, we have already converted the RAW files into the `ms2` file format, using [msconvert](http://proteowizard.sourceforge.net/downloads.shtml), and assigned accurate precursor masses to these ms2 spectra, using [Dinosaur](https://github.com/fickludd/dinosaur).
 
