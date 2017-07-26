@@ -15,7 +15,7 @@ We will be analyzing data from a study on bladder cancer [(Latosinska et al., 20
 
 1. Create a folder to store all the files for this workshop, named `maracluster_workshop`.
 
-2. Unzip the file `Latosinska_LFQ_ms2.zip` containing the ms2 files into a new subfolder, named `ms2`. 
+2. Unzip the file `[Latosinska_LFQ_ms2.zip](https://app.box.com/s/xqez1gnvikfbzmofbksmjk6sj63ym3ct)` containing the ms2 files into a new subfolder, named `ms2`. 
 
 ## Running MaRaCluster
 
