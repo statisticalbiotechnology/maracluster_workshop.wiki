@@ -108,3 +108,14 @@ You can explore the MODa output, `Latosinska_LFQ_consensus.moda.psms.tsv`, and c
 * run MODa on more (e.g. smaller) unidentified clusters
 * run some type of statistical analysis tool, such as Percolator, on the MODa results to control the quality of the hits.
 * run de novo search algorithms, e.g. [PepNovo+](http://proteomics.ucsd.edu/Software/PepNovo/), [Novor](https://www.rapidnovor.com/download/) or [PNovo+](http://pfind.ict.ac.cn/software/pNovo/), on the clusters that MODa still could not identify.
+
+## Some useful UNIX oneliner commands to analyze MODa results
+* To list all modifications with a MODa assigned probability greater than 0.9 use:
+    ```
+cat consensus/Latosinska_LFQ_consensus.moda.psms.tsv | grep -E $'\t(1\.0|0\.9)'
+    ```
+* To list the proteins they map to, run:
+    ```
+cat consensus/Latosinska_LFQ_consensus.moda.psms.tsv | grep -E $'\t(1\.0|0\.9)' | cut -f 6 | sort | uniq -c | sort -rn | gawk '{print $2}' | xargs -I pat grep pat -m 1 scripts/swissprot_human_151112.with_contaminants.revCat.fasta 
+    ```
+
